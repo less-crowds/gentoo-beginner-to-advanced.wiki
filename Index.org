@@ -1,0 +1,2 @@
+* Hello
+Welcome to the Gentoo-beginner-to-advanced wiki!
